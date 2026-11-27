@@ -1,0 +1,47 @@
+{
+  "id": "demo_darmstadt",
+  "title": "Darmstadt Moat Walk (Demo)",
+  "place": "darmstadt_a",
+  "physics": {"world": "corridor", "stayNearPath": false},
+  "spawn": {
+    "pos": [
+      0.0,
+      1.45,
+      0.0
+    ],
+    "dir": [
+      0.841663,
+      0.0,
+      0.540003
+    ]
+  },
+  "presets": [
+    "clear",
+    "overcast",
+    "fog",
+    "rain",
+    "dusk",
+    "night",
+    "snow"
+  ],
+  "lights": "lights.json",
+  "sounds": "sounds.json",
+  "default_surface": "stone",
+  "surface_zones": [
+    { "surface": "stone", "arc": [0, 7] },
+    { "surface": "concrete", "arc": [7, 19] },
+    { "surface": "gravel", "arc": [19, 45] },
+    { "surface": "grass", "arc": [45, 100] }
+  ],
+  "ambience_zones": [
+    { "zone": "bridge", "arc": [0, 7], "fade_seconds": 1.8 },
+    { "zone": "tunnel", "arc": [7, 19], "fade_seconds": 1.5 },
+    { "zone": "garden", "arc": [19, 100], "fade_seconds": 2.0 }
+  ],
+  "weather": "clear",
+  "markers": "markers.json",
+  "entities": "entities.json",
+  "loop": "loop.json",
+  "anomalies": "anomalies.json",
+  "events": "events.json"
+}

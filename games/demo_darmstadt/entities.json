@@ -1,0 +1,61 @@
+{
+  "game": "demo_darmstadt",
+  "entities": [
+    {
+      "id": "chair_tunnel_1",
+      "asset": "test_chair",
+      "transform": {
+        "position": [9.2617, -2.0732, 7.0282],
+        "yaw_deg": 147.6,
+        "scale": 1.0
+      },
+      "physics": {
+        "type": "dynamic",
+        "mass_kg": 8.0,
+        "collider": "compound",
+        "friction": 0.65,
+        "restitution": 0.1,
+        "break_force": 600,
+        "fracture_chunks": 20
+      },
+      "interact": {
+        "push": true,
+        "pickup": true,
+        "inspect": false
+      },
+      "tags": ["furniture", "chair"],
+      "render": {
+        "color_match": true,
+        "light_match": {"gain": 0.92, "kelvin": 5400, "saturation": 0.84, "ao": 0.22},
+        "contact_shadow": true,
+        "visible": true
+      }
+    },
+    {
+      "id": "t23_chair_tunnel_2",
+      "asset": "test_chair",
+      "transform": {
+        "position": [
+          8.7785,
+          -1.7604,
+          3.6219
+        ],
+        "rotation": [
+          0.0314358,
+          0.9607863,
+          0.000832,
+          0.275501
+        ],
+        "yaw_deg": 148.0,
+        "scale": 1.0
+      },
+      "physics": {
+        "type": "static",
+        "collider": "box"
+      },
+      "tags": [
+        "agent-toolkit"
+      ]
+    }
+  ]
+}

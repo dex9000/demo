@@ -1,0 +1,62 @@
+{
+  "id": "test_chair",
+  "splat": "scene.spz",
+  "coordinate_system": "right-handed Y-up meters; origin at bottom center on floor (y=0)",
+  "num_splats": 41958,
+  "sh_degree": 3,
+  "scale_source": "manual",
+  "scale_m_per_unit": 0.196485,
+  "bbox": {
+    "min": [
+      -0.2986,
+      0.035,
+      -0.371
+    ],
+    "max": [
+      0.3278,
+      1.1444,
+      0.2862
+    ],
+    "size": [
+      0.6263,
+      1.1093,
+      0.6572
+    ],
+    "exact_min": [
+      -0.3702,
+      0.03,
+      -0.3796
+    ],
+    "exact_max": [
+      0.3727,
+      1.1536,
+      0.3527
+    ],
+    "footprint_radius_m": 0.3413
+  },
+  "color_summary": {
+    "mean_linear_rgb": [
+      0.220539,
+      0.228709,
+      0.232842
+    ],
+    "mean_srgb": [
+      0.411737,
+      0.422065,
+      0.427028
+    ],
+    "median_linear_rgb": [
+      0.116157,
+      0.125152,
+      0.12891
+    ],
+    "mean_luminance_linear": 0.227271,
+    "sample_count": 41958
+  },
+  "cutout": {
+    "radius_m": 0.38,
+    "y_min_m": 0.03,
+    "y_max_m": 1.2244,
+    "chair_height_m": 1.1444
+  }
+}

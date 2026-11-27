@@ -1,0 +1,15 @@
+{
+  "ambient": 0.21,
+  "lights": [
+    {
+      "id": "tunnel_bulb", "type": "point", "position": [9.7, 0.6, 7.6],
+      "range": 6.5, "intensity": 0.84, "kelvin": 3100, "seed": 39
+    },
+    {
+      "id": "landing_timer", "type": "spot", "position": [5.1, 1.8, 3.8],
+      "direction": [0.5, -0.78, 0.37], "angle_deg": 48,
+      "range": 5, "intensity": 0.7, "kelvin": 4100, "pattern": "hum",
+      "timer": {"radius": 5.5, "seconds": 12}
+    }
+  ]
+}

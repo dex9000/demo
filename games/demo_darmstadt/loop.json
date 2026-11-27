@@ -1,0 +1,38 @@
+{
+  "mode": "exit8",
+  "start": 4,
+  "end": 25,
+  "start_zone": 1,
+  "end_zone": 1,
+  "goal": 8,
+  "anomaly_chance": 0.5,
+  "fade_seconds": 0.6,
+  "transition": {
+    "type": "fade",
+    "duration": 0.6,
+    "sound": "loop.round_start"
+  },
+  "sign": {
+    "enabled": true,
+    "arc": 6.2,
+    "offset": [1.1, 1.55, 0],
+    "template": "PASSAGE {counter}",
+    "subtext": "GOAL {goal}",
+    "exit_text": "EXIT OPEN",
+    "font": "bold 84px ui-monospace, monospace",
+    "width": 0.92,
+    "height": 0.56,
+    "bg_color": "#ece4d0",
+    "text_color": "#1d1d19",
+    "border_color": "#3d392e"
+  },
+  "exit": {
+    "enabled": true,
+    "arc": 27.5,
+    "radius": 2.2,
+    "label": "EXIT",
+    "title": "EXIT REACHED",
+    "subtitle": "You escaped the Darmstadt moat.",
+    "body": "Every passage accounted for. Step back in whenever you are ready."
+  }
+}

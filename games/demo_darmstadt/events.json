@@ -1,0 +1,74 @@
+[
+  {
+    "id": "demo_tunnel_intro",
+    "when": {
+      "type": "enter_zone",
+      "shape": "arc",
+      "arc": [7, 19]
+    },
+    "do": [
+      {
+        "type": "subtitle",
+        "text": "The stone tunnel smells of damp masonry.",
+        "duration_s": 3.5
+      }
+    ],
+    "undo": "auto",
+    "once": true
+  },
+  {
+    "id": "demo_chair_gaze_flicker",
+    "when": {
+      "type": "look_at",
+      "entity": "chair_tunnel_1",
+      "cone_deg": 20,
+      "distance": 8,
+      "duration_s": 3
+    },
+    "if": {
+      "flag": "dark_mode == true"
+    },
+    "do": [
+      {
+        "type": "light_flicker",
+        "light": "tunnel_bulb",
+        "pattern": "dying",
+        "duration_s": 1.4
+      }
+    ],
+    "undo": "auto",
+    "once": true
+  },
+  {
+    "id": "demo_chair_throw_event",
+    "when": {
+      "type": "throw",
+      "entity": "chair_tunnel_1"
+    },
+    "do": [
+      {
+        "type": "fire",
+        "event": "demo.chair_thrown"
+      }
+    ],
+    "undo": "none",
+    "cooldown_s": 1.0
+  },
+  {
+    "id": "demo_chair_throw_sound",
+    "when": {
+      "type": "event",
+      "name": "demo.chair_thrown"
+    },
+    "do": [
+      {
+        "type": "sound_play",
+        "event": "anomaly.footsteps_behind",
+        "behind_player": true,
+        "distance": 2.6,
+        "volume": 0.7
+      }
+    ],
+    "undo": "auto"
+  }
+]

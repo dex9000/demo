@@ -1,0 +1,322 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Splat Walk</title>
+    <script type="module" crossorigin src="./assets/index-C96bUx9a.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-BMy2KfiD.css">
+  </head>
+  <body>
+    <div id="canvas-root"></div>
+
+    <!-- Loading screen -->
+    <div id="loading-screen" class="overlay">
+      <div class="loading-card">
+        <div class="loading-title">SPLAT WALK</div>
+        <div id="loading-scene" class="loading-scene">demo_darmstadt</div>
+        <div class="progress-track">
+          <div id="loading-bar" class="progress-bar"></div>
+        </div>
+        <div id="loading-status" class="loading-status">Initializing...</div>
+        <div id="loading-error" class="loading-error hidden"></div>
+      </div>
+    </div>
+
+    <!-- Center crosshair (play dot in Walk mode, full reticle in Editor mode) -->
+    <div id="crosshair" class="crosshair crosshair-play hidden" aria-hidden="true">
+      <span class="ch-h"></span>
+      <span class="ch-v"></span>
+      <span class="ch-dot"></span>
+      <div id="crosshair-hint" class="crosshair-hint"></div>
+    </div>
+
+    <!-- Top-left telemetry -->
+    <div id="hud-top-left" class="hud-panel hud-top-left">
+      <div class="hud-row">
+        <span id="hud-mode" class="badge badge-walk" title="Toggle Walk/Fly (Tab)">WALK</span>
+        <span id="hud-weather" class="badge badge-weather badge-weather-clear">CLEAR</span>
+        <span id="hud-marker-badge" class="badge badge-marker hidden">EDITOR</span>
+        <span id="hud-collider-badge" class="badge badge-collider hidden">COLLIDERS</span>
+        <span id="hud-fps" class="mono">-- fps</span>
+      </div>
+      <div id="hud-scene-info" class="hud-sub mono">game: --</div>
+    </div>
+
+    <!-- Top-right controls -->
+    <div id="hud-top-right" class="hud-panel hud-top-right">
+      <div class="toolbar">
+        <button id="btn-weather" class="btn" type="button" title="Cycle atmosphere/weather preset (N)">
+          Weather: Clear
+        </button>
+        <button id="btn-audio" class="btn" type="button" title="Toggle ambience audio (V)">
+          Audio: On
+        </button>
+        <input
+          id="audio-volume"
+          class="slider-compact"
+          type="range"
+          min="0"
+          max="1"
+          step="0.05"
+          value="0.7"
+          title="Ambience volume"
+        />
+        <button id="btn-download-markers" class="btn hidden" type="button" title="Download markers.json">
+          JSON (<span id="marker-count">0</span>)
+        </button>
+        <button id="btn-settings" class="btn" type="button" title="Quality &amp; viewer settings">
+          Settings
+        </button>
+        <button id="btn-help" class="btn" type="button" title="Keybindings help (H)">
+          H
+        </button>
+      </div>
+
+      <!-- Quality & viewer settings popover -->
+      <div id="settings-popover" class="popover hidden">
+        <div class="popover-title">Quality &amp; Controls</div>
+
+        <label class="setting-row">
+          <span>Weather (N)</span>
+          <select id="opt-weather">
+            <option value="clear" selected>Clear</option>
+            <option value="overcast">Overcast</option>
+            <option value="fog">Fog</option>
+            <option value="rain">Rain</option>
+            <option value="dusk">Dusk</option>
+            <option value="night">Night</option>
+            <option value="snow">Snow</option>
+          </select>
+        </label>
+
+        <hr class="popover-sep" />
+
+        <label class="setting-row">
+          <span>Pixel ratio</span>
+          <select id="opt-pixel-ratio">
+            <option value="0.75">0.75x (Fast)</option>
+            <option value="1" selected>1.0x (Default)</option>
+            <option value="1.5">1.5x</option>
+            <option value="native">Native</option>
+          </select>
+        </label>
+
+        <label class="setting-row">
+          <span>Spark maxStdDev</span>
+          <select id="opt-max-stddev">
+            <option value="2.236">2.24 (Fast)</option>
+            <option value="2.5">2.50 (Balanced)</option>
+            <option value="2.828" selected>2.83 (Default)</option>
+          </select>
+        </label>
+
+        <label class="setting-row">
+          <span>Min pixel radius</span>
+          <select id="opt-min-pixel">
+            <option value="0" selected>0 px (All)</option>
+            <option value="0.5">0.5 px (Fast)</option>
+            <option value="1.0">1.0 px (Faster)</option>
+          </select>
+        </label>
+
+        <label class="setting-row">
+          <span>SH degree (maxSh)</span>
+          <select id="opt-max-sh">
+            <option value="0">0 (DC only, fastest)</option>
+            <option value="1">1</option>
+            <option value="2">2</option>
+            <option value="3" selected>3 (Full)</option>
+          </select>
+        </label>
+
+        <label class="setting-row setting-check">
+          <input id="opt-sort-radial" type="checkbox" checked />
+          <span>Radial splat sorting</span>
+        </label>
+
+        <label class="setting-row setting-check">
+          <input id="opt-stochastic" type="checkbox" />
+          <span>Stochastic splats (no sort)</span>
+        </label>
+
+        <hr class="popover-sep" />
+
+        <label class="setting-row setting-check">
+          <input id="opt-head-bob" type="checkbox" checked />
+          <span>Head bob (Shift+B)</span>
+        </label>
+
+        <label class="setting-row setting-check">
+          <input id="opt-marker-raycast" type="checkbox" checked />
+          <span>Marker raycast (auto fallback)</span>
+        </label>
+
+        <label class="setting-row">
+          <span>Fallback dist: <strong id="opt-marker-dist-val">3.0 m</strong></span>
+          <input id="opt-marker-dist" type="range" min="0.5" max="20" step="0.5" value="3.0" />
+        </label>
+
+        <hr class="popover-sep" />
+
+        <label class="setting-row setting-check">
+          <input id="opt-prop-color-match" type="checkbox" checked />
+          <span>Entity colour match</span>
+        </label>
+
+        <label class="setting-row setting-check">
+          <input id="opt-prop-shadow" type="checkbox" checked />
+          <span>Entity contact shadow</span>
+        </label>
+      </div>
+    </div>
+
+    <!-- Bottom-left position & corridor telemetry -->
+    <div id="hud-bottom-left" class="hud-panel hud-bottom-left mono">
+      <div id="hud-pos">pos: 0.00, 0.00, 0.00</div>
+      <div id="hud-dist">corridor: 0.00 / 2.50 m</div>
+      <div id="hud-extra" class="hud-sub"></div>
+    </div>
+
+    <!-- Bottom-center pointer-lock prompt -->
+    <div id="lock-prompt" class="lock-prompt hidden">
+      Click scene to walk · <kbd>E</kbd> pick up · <kbd>F</kbd> push · <kbd>C</kbd> colliders · <kbd>H</kbd> help
+    </div>
+
+    <!-- Marker note modal -->
+    <div id="marker-modal" class="overlay modal-backdrop hidden">
+      <div class="modal-card">
+        <div class="modal-title">New Marker #<span id="marker-modal-id">1</span></div>
+        <div id="marker-modal-meta" class="modal-meta mono"></div>
+        <label class="modal-label" for="marker-note-input">Note (optional)</label>
+        <input
+          id="marker-note-input"
+          class="modal-input"
+          type="text"
+          placeholder="e.g. tunnel arch crack, bench, dark doorway..."
+          autocomplete="off"
+        />
+        <div class="modal-actions">
+          <button id="marker-cancel-btn" class="btn" type="button">Cancel (Esc)</button>
+          <button id="marker-save-btn" class="btn btn-primary" type="button">Save (Enter)</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Keybindings help overlay (H) -->
+    <div id="help-overlay" class="overlay modal-backdrop hidden">
+      <div class="modal-card help-card">
+        <div class="modal-title">Controls &amp; Shortcuts</div>
+        <table class="help-table">
+          <tbody>
+            <tr><td><kbd>Click</kbd></td><td>Lock mouse cursor &amp; start ambience audio</td></tr>
+            <tr><td><kbd>W A S D</kbd> / <kbd>Arrows</kbd></td><td>Move (walking into dynamic objects pushes them)</td></tr>
+            <tr><td><kbd>Shift</kbd></td><td>Run (walk mode) / speed boost (fly mode)</td></tr>
+            <tr><td><kbd>E</kbd> (walk)</td><td>Pick up aimed object (&le; 25 kg) / Drop held object</td></tr>
+            <tr><td><kbd>Left Click</kbd> (holding)</td><td>Throw held object</td></tr>
+            <tr><td><kbd>F</kbd> (not holding)</td><td>Push impulse on aimed object</td></tr>
+            <tr><td><kbd>C</kbd></td><td>Toggle physics colliders wireframe</td></tr>
+            <tr><td><kbd>G</kbd> (play)</td><td>Show world surfaces and walkable cells when geometry is loaded</td></tr>
+            <tr><td><kbd>Tab</kbd></td><td>Toggle Free-Fly mode (<kbd>Q</kbd>/<kbd>E</kbd> down/up, wheel speed)</td></tr>
+            <tr><td><kbd>M</kbd></td><td>Toggle Marker &amp; Entity Editor mode</td></tr>
+            <tr><td><kbd>Left Click</kbd> (editor)</td><td>Place marker (or save grabbed entity to entities.json)</td></tr>
+            <tr><td><kbd>G</kbd> (editor)</td><td>Grab nearest entity &amp; move (wheel rotates yaw, Esc cancels)</td></tr>
+            <tr><td><kbd>L</kbd> (editor)</td><td>Settle grabbed entity on floor, sleep and save</td></tr>
+            <tr><td><kbd>Delete</kbd> / <kbd>Backspace</kbd></td><td>Delete marker under crosshair (editor mode)</td></tr>
+            <tr><td><kbd>N</kbd></td><td>Cycle atmosphere / weather preset</td></tr>
+            <tr><td><kbd>T</kbd></td><td>Toggle trajectory &amp; corridor boundary overlay</td></tr>
+            <tr><td><kbd>Shift+B</kbd></td><td>Toggle walk head bob</td></tr>
+            <tr><td><kbd>B</kbd> / <kbd>Shift+F</kbd></td><td>Break aimed object / strong kick</td></tr>
+            <tr><td><kbd>K</kbd> / <kbd>R</kbd></td><td>Crumble &amp; reform / restore all</td></tr>
+            <tr><td><kbd>V</kbd></td><td>Mute / unmute ambience audio</td></tr>
+            <tr><td><kbd>`</kbd></td><td>Loop debug</td></tr>
+            <tr><td><kbd>A</kbd></td><td>Editor: anomaly panel</td></tr>
+            <tr><td><kbd>P</kbd></td><td>Save PNG screenshot (anomaly panel: preview)</td></tr>
+            <tr><td><kbd>H</kbd></td><td>Toggle this help overlay</td></tr>
+            <tr><td><kbd>Esc</kbd></td><td>Release mouse cursor / close dialog</td></tr>
+          </tbody>
+        </table>
+        <div class="modal-actions">
+          <button id="help-close-btn" class="btn btn-primary" type="button">Close (H)</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Toast notifications -->
+    <div id="toast" class="toast hidden"></div>
+
+    <!-- Record mode safe-frame aspect overlay (?record=1 preview) -->
+    <div id="record-safe-frame" class="record-safe-frame hidden" aria-hidden="true">
+      <div id="record-safe-box" class="record-safe-box">
+        <span id="record-safe-label" class="record-safe-label mono"></span>
+      </div>
+    </div>
+
+    <!-- Record mode panel (?record=1 only) -->
+    <div id="record-panel" class="hud-panel record-panel hidden">
+      <div class="rec-header">
+        <span class="badge badge-record">RECORD</span>
+        <span id="rec-summary" class="rec-summary mono">0 keys</span>
+      </div>
+      <div class="rec-grid">
+        <label class="rec-field">
+          <span>Shot</span>
+          <input id="rec-name" class="rec-input mono" type="text" value="shot_1" autocomplete="off" />
+        </label>
+        <label class="rec-field">
+          <span>Format</span>
+          <select id="rec-format" class="rec-input">
+            <option value="vertical_1080" selected>9:16 1080×1920</option>
+            <option value="vertical_2160">9:16 2160×3840</option>
+            <option value="landscape_1080">16:9 1920×1080</option>
+            <option value="landscape_2160">16:9 3840×2160</option>
+          </select>
+        </label>
+        <label class="rec-field">
+          <span>FPS</span>
+          <input id="rec-fps" class="rec-input mono" type="number" min="1" max="240" step="1" value="30" />
+        </label>
+        <label class="rec-field">
+          <span>Ease</span>
+          <select id="rec-ease" class="rec-input">
+            <option value="linear" selected>Linear</option>
+            <option value="inout">Ease In-Out</option>
+          </select>
+        </label>
+        <label class="rec-field">
+          <span>Settle</span>
+          <input id="rec-settle" class="rec-input mono" type="number" min="0" max="30" step="1" value="3" />
+        </label>
+      </div>
+      <div id="rec-keys-list" class="rec-keys-list"></div>
+      <div id="rec-events-info" class="rec-events-info mono">Events: 0</div>
+      <div class="rec-actions">
+        <button id="rec-btn-add" class="btn" type="button" title="Add keyframe from camera (J)">+ Key (J)</button>
+        <button id="rec-btn-del" class="btn" type="button" title="Delete selected keyframe (Shift+J)">Del (⇧J)</button>
+        <button id="rec-btn-preview" class="btn btn-primary" type="button" title="Preview shot (O)">Preview (O)</button>
+        <button id="rec-btn-export" class="btn btn-record" type="button" title="Export offline frames (Shift+O)">Export (⇧O)</button>
+      </div>
+      <div class="rec-io">
+        <select id="rec-load-select" class="rec-input mono" title="Saved shots"></select>
+        <button id="rec-btn-load" class="btn" type="button">Load</button>
+        <button id="rec-btn-save" class="btn btn-primary" type="button">Save</button>
+      </div>
+    </div>
+
+    <style>
+      [hidden] { display: none !important; }
+      #loop-counter { position: fixed; top: 14%; left: 50%; transform: translateX(-50%); z-index: 20; background: #d4cbad; color: #24241e; padding: 8px 22px; font: bold 26px monospace; border: 3px solid #4e4a3e; pointer-events: none; }
+      #loop-fade { position: fixed; inset: 0; background: black; opacity: 0; z-index: 100; pointer-events: none; }
+      #loop-exit { position: fixed; inset: 0; background: #111; color: white; z-index: 101; display: grid; place-content: center; text-align: center; }
+      #loop-debug, #anomaly-editor { position: fixed; z-index: 102; top: 10%; right: 2%; background: #151923; color: white; border: 1px solid #666; padding: 12px; max-height: 80vh; overflow: auto; width: 320px; }
+      #loop-debug button { display: block; margin: 5px; }
+      #anomaly-editor label { display: block; margin: 5px 0; }
+      #anomaly-editor textarea { width: 100%; font: 12px monospace; }
+    </style>
+    <div id="loop-counter" hidden></div>
+    <div id="loop-fade"></div>
+    <div id="loop-exit" hidden><h1>EXIT</h1><p>Escape — restart</p></div>
+    <div id="loop-debug" hidden></div>
+    <div id="anomaly-editor" hidden></div>
+  </body>
+</html>

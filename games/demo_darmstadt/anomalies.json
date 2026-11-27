@@ -1,0 +1,164 @@
+[
+  {
+    "id":"bulb_out", "type":"light_off", "params":{"light":"tunnel_bulb"}, "weight":1, "min_round":1
+  },
+  {
+    "id":"bulb_dying", "type":"light_flicker", "params":{"light":"tunnel_bulb","pattern":"dying"}, "weight":1, "min_round":1
+  },
+  {
+    "id":"bulb_blue", "type":"light_color", "params":{"light":"tunnel_bulb","kelvin":14000}, "weight":1, "min_round":1
+  },
+  {
+    "id": "missing_chair",
+    "type": "entity_toggle",
+    "params": {
+      "entity": "chair_tunnel_1",
+      "visible": false
+    },
+    "weight": 1,
+    "min_round": 1
+  },
+  {
+    "id": "turned_chair",
+    "type": "entity_transform",
+    "params": {
+      "entity": "chair_tunnel_1",
+      "rotation_deg": [
+        0,
+        327.6,
+        0
+      ]
+    },
+    "weight": 1,
+    "min_round": 1
+  },
+  {
+    "id": "large_chair",
+    "type": "entity_transform",
+    "params": {
+      "entity": "chair_tunnel_1",
+      "scale": 1.2
+    },
+    "weight": 1,
+    "min_round": 1
+  },
+  {
+    "id": "shifted_chair",
+    "type": "entity_transform",
+    "params": {
+      "entity": "chair_tunnel_1",
+      "position": [
+        10.1,
+        -2.05,
+        6.6
+      ]
+    },
+    "weight": 1,
+    "min_round": 1
+  },
+  {
+    "id": "fog_bank",
+    "type": "atmosphere",
+    "params": {
+      "preset": "fog"
+    },
+    "weight": 1,
+    "min_round": 1
+  },
+  {
+    "id": "dusk",
+    "type": "atmosphere",
+    "params": {
+      "preset": "dusk"
+    },
+    "weight": 1,
+    "min_round": 1
+  },
+  {
+    "id": "green_patch",
+    "type": "region_tint",
+    "params": {
+      "center": [
+        9,
+        0,
+        5
+      ],
+      "shape": "sphere",
+      "radius": 2,
+      "color": [
+        0.55,
+        1,
+        0.55
+      ]
+    },
+    "weight": 1,
+    "min_round": 1
+  },
+  {
+    "id": "breathing_wall",
+    "type": "region_distort",
+    "params": {
+      "center": [
+        14,
+        0,
+        8
+      ],
+      "shape": "sphere",
+      "radius": 2,
+      "amplitude": 0.08,
+      "frequency": 0.7
+    },
+    "weight": 1,
+    "min_round": 1
+  },
+  {
+    "id": "missing_patch",
+    "type": "region_remove",
+    "params": {
+      "center": [
+        17,
+        0,
+        10
+      ],
+      "shape": "box",
+      "size": [
+        1,
+        1.5,
+        1
+      ]
+    },
+    "weight": 1,
+    "min_round": 1
+  },
+  {
+    "id": "low_hum",
+    "type": "sound",
+    "params": {
+      "position": [
+        12,
+        -0.5,
+        7
+      ],
+      "volume": 0.18,
+      "clip": "hum.json"
+    },
+    "weight": 1,
+    "min_round": 1
+  },
+  {
+    "id": "footsteps_behind",
+    "type": "sound",
+    "params": {
+      "event": "anomaly.footsteps_behind",
+      "behind_player": true,
+      "distance": 2.4,
+      "loop": false,
+      "delay": 2.5,
+      "repeat": 0.62,
+      "repeat_count": 5,
+      "volume": 0.85
+    },
+    "weight": 1,
+    "min_round": 1
+  }
+]

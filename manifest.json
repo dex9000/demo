@@ -1,0 +1,192 @@
+{
+  "game": "demo_darmstadt",
+  "builtAt": "2026-11-27T19:34:37.882Z",
+  "hasLowPlaceProfile": true,
+  "budgets": {
+    "firstLoadMb": 15,
+    "totalMb": 150
+  },
+  "firstLoad": {
+    "bytes": 11663192,
+    "mb": 11.123,
+    "fileCount": 17,
+    "files": [
+      "assets/index-BMy2KfiD.css",
+      "assets/index-C96bUx9a.js",
+      "assets/places/darmstadt_a/ambience.ogg",
+      "assets/places/darmstadt_a/props.json",
+      "assets/places/darmstadt_a/scene_low.spz",
+      "assets/places/darmstadt_a/scene.json",
+      "assets/props/test_chair/prop.json",
+      "assets/props/test_chair/scene.spz",
+      "games/demo_darmstadt/anomalies.json",
+      "games/demo_darmstadt/entities.json",
+      "games/demo_darmstadt/events.json",
+      "games/demo_darmstadt/game.json",
+      "games/demo_darmstadt/lights.json",
+      "games/demo_darmstadt/loop.json",
+      "games/demo_darmstadt/markers.json",
+      "games/demo_darmstadt/sounds.json",
+      "index.html"
+    ]
+  },
+  "total": {
+    "bytes": 46859613,
+    "mb": 44.689,
+    "fileCount": 25
+  },
+  "budgetOk": true,
+  "violations": [],
+  "files": [
+    {
+      "path": "assets/index-BMy2KfiD.css",
+      "bytes": 10349,
+      "category": "app",
+      "firstLoad": true
+    },
+    {
+      "path": "assets/index-C96bUx9a.js",
+      "bytes": 5967193,
+      "category": "app",
+      "firstLoad": true
+    },
+    {
+      "path": "assets/places/darmstadt_a/ambience.ogg",
+      "bytes": 1147026,
+      "category": "place_audio",
+      "firstLoad": true
+    },
+    {
+      "path": "assets/places/darmstadt_a/geometry/collision.glb",
+      "bytes": 2547284,
+      "category": "place_geometry",
+      "firstLoad": false
+    },
+    {
+      "path": "assets/places/darmstadt_a/geometry/soft.glb",
+      "bytes": 198096,
+      "category": "place_geometry",
+      "firstLoad": false
+    },
+    {
+      "path": "assets/places/darmstadt_a/geometry/surface.bin",
+      "bytes": 135161,
+      "category": "place_geometry",
+      "firstLoad": false
+    },
+    {
+      "path": "assets/places/darmstadt_a/geometry/walkable.json",
+      "bytes": 222180,
+      "category": "place_geometry",
+      "firstLoad": false
+    },
+    {
+      "path": "assets/places/darmstadt_a/props.json",
+      "bytes": 311,
+      "category": "place_meta",
+      "firstLoad": true
+    },
+    {
+      "path": "assets/places/darmstadt_a/scene_low.spz",
+      "bytes": 3449572,
+      "category": "place_splat_low",
+      "firstLoad": true
+    },
+    {
+      "path": "assets/places/darmstadt_a/scene_medium.spz",
+      "bytes": 9754395,
+      "category": "place_splat_medium",
+      "firstLoad": false
+    },
+    {
+      "path": "assets/places/darmstadt_a/scene.json",
+      "bytes": 59031,
+      "category": "place_meta",
+      "firstLoad": true
+    },
+    {
+      "path": "assets/places/darmstadt_a/scene.spz",
+      "bytes": 22339153,
+      "category": "place_splat_high",
+      "firstLoad": false
+    },
+    {
+      "path": "assets/props/test_chair/prop.json",
+      "bytes": 1046,
+      "category": "prop_meta",
+      "firstLoad": true
+    },
+    {
+      "path": "assets/props/test_chair/scene.spz",
+      "bytes": 996996,
+      "category": "prop_splat_high",
+      "firstLoad": true
+    },
+    {
+      "path": "games/demo_darmstadt/anomalies.json",
+      "bytes": 2839,
+      "category": "game_config",
+      "firstLoad": true
+    },
+    {
+      "path": "games/demo_darmstadt/audio/hum.json",
+      "bytes": 45,
+      "category": "game_audio",
+      "firstLoad": false
+    },
+    {
+      "path": "games/demo_darmstadt/audio/README.md",
+      "bytes": 107,
+      "category": "game_audio",
+      "firstLoad": false
+    },
+    {
+      "path": "games/demo_darmstadt/entities.json",
+      "bytes": 1288,
+      "category": "game_config",
+      "firstLoad": true
+    },
+    {
+      "path": "games/demo_darmstadt/events.json",
+      "bytes": 1346,
+      "category": "game_config",
+      "firstLoad": true
+    },
+    {
+      "path": "games/demo_darmstadt/game.json",
+      "bytes": 1067,
+      "category": "game_config",
+      "firstLoad": true
+    },
+    {
+      "path": "games/demo_darmstadt/lights.json",
+      "bytes": 451,
+      "category": "game_config",
+      "firstLoad": true
+    },
+    {
+      "path": "games/demo_darmstadt/loop.json",
+      "bytes": 852,
+      "category": "game_config",
+      "firstLoad": true
+    },
+    {
+      "path": "games/demo_darmstadt/markers.json",
+      "bytes": 48,
+      "category": "game_config",
+      "firstLoad": true
+    },
+    {
+      "path": "games/demo_darmstadt/sounds.json",
+      "bytes": 8897,
+      "category": "game_config",
+      "firstLoad": true
+    },
+    {
+      "path": "index.html",
+      "bytes": 14880,
+      "category": "app",
+      "firstLoad": true
+    }
+  ]
+}

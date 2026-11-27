@@ -1,0 +1,18 @@
+{
+  "scene": "darmstadt_a",
+  "props": [
+    {
+      "id": "chair_tunnel_1",
+      "src": "./props/test_chair/prop.json",
+      "position": [
+        9.2617,
+        -2.0732,
+        7.0282
+      ],
+      "yaw_deg": 147.6,
+      "scale": 1.0,
+      "color_match": true,
+      "contact_shadow": true
+    }
+  ]
+}
