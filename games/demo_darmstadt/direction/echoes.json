@@ -1,0 +1,905 @@
+{
+  "version": 1,
+  "id": "echoes",
+  "title": "Echoes of Light — Darmstadt Moat (Claude cut 2)",
+  "duration": 45,
+  "fps": 30,
+  "loop": true,
+  "track": {
+    "file": "direction/echoes.ogg",
+    "analysis": "direction/echoes.analysis.json",
+    "from": 0,
+    "duration": 45,
+    "fadeIn": 1.2,
+    "fadeOut": 2.4,
+    "volume": 0.88
+  },
+  "intensity": {
+    "smooth": 1.5,
+    "music": 0.35,
+    "afterglow": {
+      "hold": 7.0,
+      "level": 0.45
+    }
+  },
+  "defaults": {},
+  "scenes": [
+    {
+      "id": "reality_intro",
+      "label": "Honest Reality",
+      "t": [
+        0,
+        5.5
+      ],
+      "in": 0,
+      "out": 1.5,
+      "ease": "inOutSine",
+      "priority": 1,
+      "channels": {
+        "intensity": 0
+      }
+    },
+    {
+      "id": "soft_entry",
+      "label": "First Wave Entry",
+      "t": [
+        4.0,
+        10.5
+      ],
+      "in": 2.2,
+      "out": 1.8,
+      "ease": "inOutSine",
+      "priority": 1,
+      "channels": {
+        "intensity": [
+          [
+            4.0,
+            0.0
+          ],
+          [
+            7.8,
+            0.38
+          ],
+          [
+            10.5,
+            0.22
+          ]
+        ],
+        "breathing.amp": {
+          "follow": "intensity",
+          "curve": [
+            [
+              0,
+              0
+            ],
+            [
+              0.5,
+              0.1
+            ]
+          ]
+        },
+        "breathing.scale": {
+          "follow": "intensity",
+          "curve": [
+            [
+              0,
+              0
+            ],
+            [
+              0.5,
+              0.08
+            ]
+          ]
+        },
+        "trail.smear": {
+          "follow": "intensity",
+          "curve": [
+            [
+              0,
+              0
+            ],
+            [
+              0.5,
+              0.34
+            ]
+          ]
+        },
+        "trail.tau": {
+          "follow": "intensity",
+          "curve": [
+            [
+              0,
+              0.02
+            ],
+            [
+              0.5,
+              0.22
+            ]
+          ]
+        },
+        "vision.edges": {
+          "follow": "intensity",
+          "curve": [
+            [
+              0,
+              0
+            ],
+            [
+              0.5,
+              0.16
+            ]
+          ]
+        },
+        "atmosphere.fog.strength": {
+          "follow": "intensity",
+          "curve": [
+            [
+              0,
+              0
+            ],
+            [
+              0.5,
+              0.22
+            ]
+          ]
+        },
+        "atmosphere.fog.near": 5.5,
+        "atmosphere.fog.far": 34.0,
+        "atmosphere.fog.color": "#9db4c8",
+        "music.loud→intensity": 0.28,
+        "music.bass→breathing.amp": 0.3
+      }
+    },
+    {
+      "id": "reality_glimpse",
+      "label": "Glimpse of Reality",
+      "t": [
+        9.0,
+        14.5
+      ],
+      "in": 1.4,
+      "out": 1.8,
+      "ease": "inOutSine",
+      "priority": 5,
+      "channels": {
+        "intensity": [
+          [
+            9.0,
+            0.15
+          ],
+          [
+            10.6,
+            0.0
+          ],
+          [
+            12.6,
+            0.0
+          ],
+          [
+            14.5,
+            0.16
+          ]
+        ],
+        "trail.smear": 0.0,
+        "trail.tau": 0.02,
+        "trail.echo": 0.0,
+        "trail.after": 0.0,
+        "breathing.amp": 0.0,
+        "breathing.scale": 0.0,
+        "flow.amount": 0.0,
+        "neon.amount": 0.0,
+        "vision.edges": 0.0,
+        "vision.halo": 0.0,
+        "depth.split": 0.0,
+        "atmosphere.fog.strength": 0.0,
+        "atmosphere.fog.near": 100.0,
+        "atmosphere.fog.far": 200.0,
+        "music.loud→intensity": 0.0,
+        "music.bass→breathing.amp": 0.0,
+        "audio.ambience.volume": 1.0
+      }
+    },
+    {
+      "id": "immersion_climb",
+      "label": "Second Wave Climb",
+      "t": [
+        "hit 2",
+        21.5
+      ],
+      "in": 2.0,
+      "out": 1.8,
+      "ease": "inOutSine",
+      "priority": 2,
+      "channels": {
+        "intensity": [
+          [
+            13.2,
+            0.16
+          ],
+          [
+            17.5,
+            0.54
+          ],
+          [
+            20.2,
+            0.72
+          ],
+          [
+            21.5,
+            0.78
+          ]
+        ],
+        "breathing.amp": {
+          "follow": "intensity",
+          "curve": [
+            [
+              0,
+              0
+            ],
+            [
+              0.8,
+              0.16
+            ]
+          ]
+        },
+        "breathing.scale": {
+          "follow": "intensity",
+          "curve": [
+            [
+              0,
+              0
+            ],
+            [
+              0.8,
+              0.14
+            ]
+          ]
+        },
+        "flow.amount": {
+          "follow": "intensity",
+          "curve": [
+            [
+              0,
+              0
+            ],
+            [
+              0.3,
+              0.05
+            ],
+            [
+              0.8,
+              0.34
+            ]
+          ]
+        },
+        "trail.smear": {
+          "follow": "intensity",
+          "curve": [
+            [
+              0,
+              0
+            ],
+            [
+              0.8,
+              0.56
+            ]
+          ]
+        },
+        "trail.tau": {
+          "follow": "intensity",
+          "curve": [
+            [
+              0,
+              0.02
+            ],
+            [
+              0.8,
+              0.36
+            ]
+          ]
+        },
+        "trail.echo": {
+          "follow": "intensity",
+          "curve": [
+            [
+              0,
+              0
+            ],
+            [
+              0.3,
+              0
+            ],
+            [
+              0.8,
+              0.42
+            ]
+          ]
+        },
+        "trail.after": {
+          "follow": "intensity",
+          "curve": [
+            [
+              0,
+              0
+            ],
+            [
+              0.8,
+              0.28
+            ]
+          ]
+        },
+        "neon.amount": {
+          "follow": "intensity",
+          "curve": [
+            [
+              0,
+              0
+            ],
+            [
+              0.3,
+              0
+            ],
+            [
+              0.8,
+              0.56
+            ]
+          ]
+        },
+        "neon.keep": 0.85,
+        "neon.vivid": {
+          "follow": "intensity",
+          "curve": [
+            [
+              0,
+              0
+            ],
+            [
+              0.8,
+              0.45
+            ]
+          ]
+        },
+        "vision.halo": {
+          "follow": "intensity",
+          "curve": [
+            [
+              0,
+              0
+            ],
+            [
+              0.8,
+              0.28
+            ]
+          ]
+        },
+        "vision.edges": {
+          "follow": "intensity",
+          "curve": [
+            [
+              0,
+              0
+            ],
+            [
+              0.8,
+              0.26
+            ]
+          ]
+        },
+        "depth.split": {
+          "follow": "intensity",
+          "curve": [
+            [
+              0,
+              0
+            ],
+            [
+              0.8,
+              0.65
+            ]
+          ]
+        },
+        "depth.near": 3.2,
+        "depth.far": 13.0,
+        "camera.zoom": {
+          "follow": "intensity",
+          "curve": [
+            [
+              0,
+              1.0
+            ],
+            [
+              0.8,
+              1.1
+            ]
+          ]
+        },
+        "camera.depthBreath": {
+          "follow": "intensity",
+          "curve": [
+            [
+              0,
+              0
+            ],
+            [
+              0.8,
+              0.032
+            ]
+          ]
+        },
+        "atmosphere.fog.strength": {
+          "follow": "intensity",
+          "curve": [
+            [
+              0,
+              0
+            ],
+            [
+              0.8,
+              0.3
+            ]
+          ]
+        },
+        "atmosphere.fog.near": 4.5,
+        "atmosphere.fog.far": 28.0,
+        "atmosphere.fog.color": "#584c8a",
+        "audio.ambience.volume": {
+          "follow": "intensity",
+          "curve": [
+            [
+              0,
+              1.0
+            ],
+            [
+              0.8,
+              0.45
+            ]
+          ]
+        },
+        "music.loud→intensity": 0.35,
+        "music.bass→breathing.amp": 0.38,
+        "music.bass→flow.amount": 0.3,
+        "music.mid→neon.amount": 0.2
+      }
+    },
+    {
+      "id": "peak_climax",
+      "label": "Peak — Echoes of Light",
+      "t": [
+        "section climax.start - 0.5",
+        "section climax.end + 1.0"
+      ],
+      "in": 2.2,
+      "out": 2.4,
+      "ease": "inOutSine",
+      "priority": 3,
+      "channels": {
+        "intensity": [
+          [
+            19.5,
+            0.66
+          ],
+          [
+            22.5,
+            0.84
+          ],
+          [
+            25.0,
+            0.74
+          ],
+          [
+            28.0,
+            0.93
+          ],
+          [
+            30.0,
+            0.84
+          ],
+          [
+            33.0,
+            1.0
+          ],
+          [
+            35.5,
+            0.96
+          ],
+          [
+            39.0,
+            0.62
+          ]
+        ],
+        "breathing.amp": {
+          "follow": "intensity",
+          "curve": [
+            [
+              0,
+              0
+            ],
+            [
+              0.6,
+              0.14
+            ],
+            [
+              1,
+              0.23
+            ]
+          ]
+        },
+        "breathing.scale": {
+          "follow": "intensity",
+          "curve": [
+            [
+              0,
+              0
+            ],
+            [
+              1,
+              0.2
+            ]
+          ]
+        },
+        "flow.amount": {
+          "follow": "intensity",
+          "curve": [
+            [
+              0,
+              0
+            ],
+            [
+              0.55,
+              0.24
+            ],
+            [
+              1,
+              0.72
+            ]
+          ]
+        },
+        "flow.speed": 0.85,
+        "dissolve.amount": [
+          [
+            26.5,
+            0.0
+          ],
+          [
+            30.0,
+            0.18
+          ],
+          [
+            33.0,
+            0.6
+          ],
+          [
+            35.5,
+            0.62
+          ],
+          [
+            37.8,
+            0.0
+          ]
+        ],
+        "dissolve.lift": 1.15,
+        "dissolve.glow": 0.85,
+        "depth.split": 0.75,
+        "depth.near": 3.0,
+        "depth.far": 12.5,
+        "trail.smear": {
+          "follow": "intensity",
+          "curve": [
+            [
+              0,
+              0
+            ],
+            [
+              1,
+              0.76
+            ]
+          ]
+        },
+        "trail.tau": {
+          "follow": "intensity",
+          "curve": [
+            [
+              0,
+              0.02
+            ],
+            [
+              1,
+              0.48
+            ]
+          ]
+        },
+        "trail.echo": {
+          "follow": "intensity",
+          "curve": [
+            [
+              0,
+              0
+            ],
+            [
+              0.3,
+              0
+            ],
+            [
+              1,
+              0.62
+            ]
+          ]
+        },
+        "trail.echoHue": 0.45,
+        "trail.after": {
+          "follow": "intensity",
+          "curve": [
+            [
+              0,
+              0
+            ],
+            [
+              1,
+              0.44
+            ]
+          ]
+        },
+        "neon.amount": {
+          "follow": "intensity",
+          "curve": [
+            [
+              0,
+              0
+            ],
+            [
+              0.35,
+              0
+            ],
+            [
+              1,
+              0.86
+            ]
+          ]
+        },
+        "neon.keep": 0.85,
+        "neon.vivid": {
+          "follow": "intensity",
+          "curve": [
+            [
+              0,
+              0
+            ],
+            [
+              1,
+              0.65
+            ]
+          ]
+        },
+        "vision.halo": {
+          "follow": "intensity",
+          "curve": [
+            [
+              0,
+              0
+            ],
+            [
+              1,
+              0.46
+            ]
+          ]
+        },
+        "vision.edges": {
+          "follow": "intensity",
+          "curve": [
+            [
+              0,
+              0
+            ],
+            [
+              1,
+              0.34
+            ]
+          ]
+        },
+        "camera.zoom": {
+          "follow": "intensity",
+          "curve": [
+            [
+              0,
+              1.0
+            ],
+            [
+              1,
+              1.16
+            ]
+          ]
+        },
+        "camera.fov": {
+          "follow": "intensity",
+          "curve": [
+            [
+              0,
+              65
+            ],
+            [
+              1,
+              70
+            ]
+          ]
+        },
+        "camera.depthBreath": {
+          "follow": "intensity",
+          "curve": [
+            [
+              0,
+              0
+            ],
+            [
+              1,
+              0.045
+            ]
+          ]
+        },
+        "atmosphere.fog.strength": 0.36,
+        "atmosphere.fog.near": 4.2,
+        "atmosphere.fog.far": 26.0,
+        "atmosphere.fog.color": "#3d2f78",
+        "audio.ambience.volume": 0.32,
+        "music.loud→intensity": 0.35,
+        "music.bass→breathing.amp": 0.44,
+        "music.bass→flow.amount": 0.42,
+        "music.mid→neon.amount": 0.25,
+        "music.high→dissolve.glow": 0.38,
+        "music.onset→flow.speed": 0.35
+      },
+      "keys": [
+        {
+          "at": "section climax.start",
+          "channel": "trail.echoHue",
+          "value": 0.68,
+          "duration": 1.6,
+          "ease": "inOutSine"
+        },
+        {
+          "at": "beat 64",
+          "channel": "vision.halo",
+          "value": 0.56,
+          "duration": 1.4,
+          "ease": "inOutSine"
+        },
+        {
+          "at": "section climax.mid",
+          "channel": "flow.speed",
+          "value": 1.25,
+          "duration": 1.8,
+          "ease": "inOutSine"
+        }
+      ]
+    },
+    {
+      "id": "afterglow_return",
+      "label": "Afterglow to Reality",
+      "t": [
+        36.5,
+        45.0
+      ],
+      "in": 2.2,
+      "out": 0,
+      "ease": "inOutSine",
+      "priority": 1,
+      "channels": {
+        "intensity": [
+          [
+            36.5,
+            0.54
+          ],
+          [
+            40.5,
+            0.18
+          ],
+          [
+            43.8,
+            0.0
+          ],
+          [
+            45.0,
+            0.0
+          ]
+        ],
+        "breathing.amp": [
+          [
+            36.5,
+            0.12
+          ],
+          [
+            41.5,
+            0.045
+          ],
+          [
+            44.4,
+            0.0
+          ],
+          [
+            45.0,
+            0.0
+          ]
+        ],
+        "trail.smear": [
+          [
+            36.5,
+            0.3
+          ],
+          [
+            41.0,
+            0.06
+          ],
+          [
+            43.8,
+            0.0
+          ]
+        ],
+        "neon.amount": [
+          [
+            36.5,
+            0.26
+          ],
+          [
+            40.5,
+            0.0
+          ]
+        ],
+        "atmosphere.fog.strength": [
+          [
+            36.5,
+            0.22
+          ],
+          [
+            42.5,
+            0.0
+          ]
+        ],
+        "audio.ambience.volume": [
+          [
+            36.5,
+            0.55
+          ],
+          [
+            43.5,
+            1.0
+          ]
+        ],
+        "music.loud→intensity": [
+          [
+            36.5,
+            0.2
+          ],
+          [
+            42.0,
+            0.0
+          ]
+        ]
+      }
+    },
+    {
+      "id": "tunnel_vortex",
+      "label": "Stone Tunnel Vortex",
+      "zone": {
+        "type": "arc",
+        "arc": [
+          7.0,
+          19.0
+        ]
+      },
+      "in": 2.2,
+      "out": 2.2,
+      "ease": "inOutSine",
+      "priority": 4,
+      "channels": {
+        "flow.mode": "vortex",
+        "flow.centerX": 9.7,
+        "flow.centerY": 0.6,
+        "flow.centerZ": 7.6,
+        "flow.radius": 6.5,
+        "atmosphere.fog.strength": 0.42,
+        "atmosphere.fog.color": "#384672",
+        "light.tunnel_bulb.intensity": 1.35,
+        "light.tunnel_bulb.kelvin": 2400
+      }
+    }
+  ]
+}

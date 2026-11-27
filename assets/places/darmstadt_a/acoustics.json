@@ -1,0 +1,1896 @@
+{
+  "schema_version": 1,
+  "place": "darmstadt_a",
+  "units": "m",
+  "material_default": "concrete",
+  "formula": "eyring",
+  "zone_source": "scene_index",
+  "speed_of_sound_mps": 343.0,
+  "generated_by": "pipeline/lib/acoustics.py",
+  "zones": [
+    {
+      "id": "Z00",
+      "name": "Z00",
+      "arc": [
+        0.0,
+        2.0
+      ],
+      "bbox": {
+        "min": [
+          -4.1675,
+          -0.4254,
+          -6.8288
+        ],
+        "max": [
+          5.9853,
+          1.45,
+          7.5792
+        ]
+      },
+      "probe_points": [
+        [
+          0.2453,
+          1.3455,
+          0.1943
+        ],
+        [
+          0.6575,
+          1.2255,
+          0.4503
+        ],
+        [
+          1.0791,
+          1.1175,
+          0.6963
+        ]
+      ],
+      "material": "concrete",
+      "absorption": 0.7524,
+      "absorption_bands": {
+        "low": 0.7499,
+        "mid": 0.7524,
+        "high": 0.7575
+      },
+      "open_fraction": 0.7448,
+      "enclosed": false,
+      "volume_m3": 10740.229,
+      "surface_area_m2": 15079.294,
+      "mean_free_path_m": 2.849,
+      "rt60_sabine_s": 0.1525,
+      "rt60_eyring_s": 0.0822,
+      "rt60_s": 0.0822,
+      "rt60_bands_s": {
+        "low": 0.0828,
+        "mid": 0.0822,
+        "high": 0.081
+      },
+      "early_reflections": [
+        {
+          "delay_ms": 8.44,
+          "gain": 0.6212,
+          "distance_m": 1.447,
+          "direction": [
+            0.0,
+            -1.0,
+            0.0
+          ]
+        },
+        {
+          "delay_ms": 9.96,
+          "gain": 0.553,
+          "distance_m": 1.708,
+          "direction": [
+            -0.7071,
+            0.0,
+            -0.7071
+          ]
+        },
+        {
+          "delay_ms": 10.12,
+          "gain": 0.5468,
+          "distance_m": 1.735,
+          "direction": [
+            -1.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "delay_ms": 38.5,
+          "gain": 0.1806,
+          "distance_m": 6.603,
+          "direction": [
+            1.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "delay_ms": 38.65,
+          "gain": 0.18,
+          "distance_m": 6.629,
+          "direction": [
+            0.7071,
+            0.0,
+            0.7071
+          ]
+        },
+        {
+          "delay_ms": 38.88,
+          "gain": 0.179,
+          "distance_m": 6.669,
+          "direction": [
+            0.0,
+            0.0,
+            1.0
+          ]
+        }
+      ],
+      "wet_scale": 0.4414,
+      "level": "L3",
+      "description": "open, width unbounded in scan"
+    },
+    {
+      "id": "Z01",
+      "name": "Z01",
+      "arc": [
+        2.0,
+        9.0
+      ],
+      "bbox": {
+        "min": [
+          -2.9962,
+          -1.7695,
+          -5.6622
+        ],
+        "max": [
+          9.5844,
+          1.0246,
+          10.142
+        ]
+      },
+      "probe_points": [
+        [
+          2.9576,
+          0.6619,
+          1.8465
+        ],
+        [
+          4.3807,
+          0.2993,
+          2.7896
+        ],
+        [
+          5.7975,
+          -0.0634,
+          3.7441
+        ]
+      ],
+      "material": "concrete",
+      "absorption": 0.4845,
+      "absorption_bands": {
+        "low": 0.4792,
+        "mid": 0.4845,
+        "high": 0.4951
+      },
+      "open_fraction": 0.4685,
+      "enclosed": false,
+      "volume_m3": 1550.441,
+      "surface_area_m2": 2202.146,
+      "mean_free_path_m": 2.816,
+      "rt60_sabine_s": 0.2341,
+      "rt60_eyring_s": 0.1712,
+      "rt60_s": 0.1712,
+      "rt60_bands_s": {
+        "low": 0.1739,
+        "mid": 0.1712,
+        "high": 0.166
+      },
+      "early_reflections": [
+        {
+          "delay_ms": 8.46,
+          "gain": 0.62,
+          "distance_m": 1.452,
+          "direction": [
+            0.0,
+            -1.0,
+            0.0
+          ]
+        },
+        {
+          "delay_ms": 10.59,
+          "gain": 0.529,
+          "distance_m": 1.816,
+          "direction": [
+            -0.7071,
+            0.0,
+            -0.7071
+          ]
+        },
+        {
+          "delay_ms": 10.89,
+          "gain": 0.5183,
+          "distance_m": 1.867,
+          "direction": [
+            -1.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "delay_ms": 12.04,
+          "gain": 0.4808,
+          "distance_m": 2.065,
+          "direction": [
+            0.0,
+            0.0,
+            -1.0
+          ]
+        },
+        {
+          "delay_ms": 13.02,
+          "gain": 0.4528,
+          "distance_m": 2.233,
+          "direction": [
+            -0.7071,
+            0.0,
+            0.7071
+          ]
+        },
+        {
+          "delay_ms": 15.33,
+          "gain": 0.3985,
+          "distance_m": 2.628,
+          "direction": [
+            0.7071,
+            0.0,
+            -0.7071
+          ]
+        },
+        {
+          "delay_ms": 15.88,
+          "gain": 0.3874,
+          "distance_m": 2.723,
+          "direction": [
+            0.0,
+            1.0,
+            0.0
+          ]
+        },
+        {
+          "delay_ms": 17.89,
+          "gain": 0.3516,
+          "distance_m": 3.068,
+          "direction": [
+            0.0,
+            0.0,
+            1.0
+          ]
+        },
+        {
+          "delay_ms": 19.41,
+          "gain": 0.3286,
+          "distance_m": 3.329,
+          "direction": [
+            1.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "delay_ms": 21.73,
+          "gain": 0.2989,
+          "distance_m": 3.726,
+          "direction": [
+            0.7071,
+            0.0,
+            0.7071
+          ]
+        }
+      ],
+      "wet_scale": 0.6486,
+      "level": "L2",
+      "description": "open, width 11.25 m"
+    },
+    {
+      "id": "Z02",
+      "name": "Z02",
+      "arc": [
+        9.0,
+        16.0
+      ],
+      "bbox": {
+        "min": [
+          5.7826,
+          -2.2991,
+          2.5029
+        ],
+        "max": [
+          18.0083,
+          1.4505,
+          14.8491
+        ]
+      },
+      "probe_points": [
+        [
+          8.671,
+          -0.4838,
+          5.6435
+        ],
+        [
+          10.1181,
+          -0.6819,
+          6.6054
+        ],
+        [
+          11.5336,
+          -0.8243,
+          7.6152
+        ]
+      ],
+      "material": "concrete",
+      "absorption": 0.1638,
+      "absorption_bands": {
+        "low": 0.1551,
+        "mid": 0.1638,
+        "high": 0.181
+      },
+      "open_fraction": 0.1379,
+      "enclosed": true,
+      "volume_m3": 341.072,
+      "surface_area_m2": 437.619,
+      "mean_free_path_m": 3.118,
+      "rt60_sabine_s": 0.7667,
+      "rt60_eyring_s": 0.7021,
+      "rt60_s": 0.7021,
+      "rt60_bands_s": {
+        "low": 0.7448,
+        "mid": 0.7021,
+        "high": 0.6288
+      },
+      "early_reflections": [
+        {
+          "delay_ms": 8.67,
+          "gain": 0.6097,
+          "distance_m": 1.487,
+          "direction": [
+            0.0,
+            -1.0,
+            0.0
+          ]
+        },
+        {
+          "delay_ms": 10.66,
+          "gain": 0.5264,
+          "distance_m": 1.828,
+          "direction": [
+            0.0,
+            1.0,
+            0.0
+          ]
+        },
+        {
+          "delay_ms": 10.93,
+          "gain": 0.5169,
+          "distance_m": 1.874,
+          "direction": [
+            0.7071,
+            0.0,
+            -0.7071
+          ]
+        },
+        {
+          "delay_ms": 12.55,
+          "gain": 0.466,
+          "distance_m": 2.151,
+          "direction": [
+            0.0,
+            0.0,
+            -1.0
+          ]
+        },
+        {
+          "delay_ms": 13.86,
+          "gain": 0.4315,
+          "distance_m": 2.377,
+          "direction": [
+            1.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "delay_ms": 14.8,
+          "gain": 0.4099,
+          "distance_m": 2.537,
+          "direction": [
+            -0.7071,
+            0.0,
+            0.7071
+          ]
+        },
+        {
+          "delay_ms": 14.93,
+          "gain": 0.407,
+          "distance_m": 2.56,
+          "direction": [
+            -0.7071,
+            0.0,
+            -0.7071
+          ]
+        },
+        {
+          "delay_ms": 15.09,
+          "gain": 0.4034,
+          "distance_m": 2.589,
+          "direction": [
+            0.0,
+            0.0,
+            1.0
+          ]
+        },
+        {
+          "delay_ms": 15.74,
+          "gain": 0.39,
+          "distance_m": 2.7,
+          "direction": [
+            -1.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "delay_ms": 17.18,
+          "gain": 0.3635,
+          "distance_m": 2.946,
+          "direction": [
+            0.7071,
+            0.0,
+            0.7071
+          ]
+        }
+      ],
+      "wet_scale": 0.8966,
+      "level": "L2",
+      "description": "enclosed, width 4.78 m, ceiling 3.22 m"
+    },
+    {
+      "id": "Z03",
+      "name": "Z03",
+      "arc": [
+        16.0,
+        24.0
+      ],
+      "bbox": {
+        "min": [
+          7.8313,
+          -2.2695,
+          2.5029
+        ],
+        "max": [
+          23.3476,
+          -0.0704,
+          20.4862
+        ]
+      },
+      "probe_points": [
+        [
+          14.5243,
+          -0.6034,
+          9.8466
+        ],
+        [
+          16.0616,
+          -0.3386,
+          11.0939
+        ],
+        [
+          17.4672,
+          -0.1876,
+          12.51
+        ]
+      ],
+      "material": "concrete",
+      "absorption": 0.5181,
+      "absorption_bands": {
+        "low": 0.5131,
+        "mid": 0.5181,
+        "high": 0.528
+      },
+      "open_fraction": 0.5032,
+      "enclosed": false,
+      "volume_m3": 2540.586,
+      "surface_area_m2": 3352.599,
+      "mean_free_path_m": 3.031,
+      "rt60_sabine_s": 0.2357,
+      "rt60_eyring_s": 0.1672,
+      "rt60_s": 0.1672,
+      "rt60_bands_s": {
+        "low": 0.1696,
+        "mid": 0.1672,
+        "high": 0.1626
+      },
+      "early_reflections": [
+        {
+          "delay_ms": 8.68,
+          "gain": 0.6094,
+          "distance_m": 1.488,
+          "direction": [
+            0.0,
+            -1.0,
+            0.0
+          ]
+        },
+        {
+          "delay_ms": 12.22,
+          "gain": 0.4755,
+          "distance_m": 2.095,
+          "direction": [
+            0.7071,
+            0.0,
+            -0.7071
+          ]
+        },
+        {
+          "delay_ms": 13.29,
+          "gain": 0.4459,
+          "distance_m": 2.278,
+          "direction": [
+            1.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "delay_ms": 13.32,
+          "gain": 0.4449,
+          "distance_m": 2.285,
+          "direction": [
+            0.0,
+            0.0,
+            -1.0
+          ]
+        },
+        {
+          "delay_ms": 13.45,
+          "gain": 0.4416,
+          "distance_m": 2.307,
+          "direction": [
+            0.7071,
+            0.0,
+            0.7071
+          ]
+        },
+        {
+          "delay_ms": 13.85,
+          "gain": 0.4317,
+          "distance_m": 2.375,
+          "direction": [
+            -0.7071,
+            0.0,
+            0.7071
+          ]
+        },
+        {
+          "delay_ms": 15.94,
+          "gain": 0.3862,
+          "distance_m": 2.733,
+          "direction": [
+            0.0,
+            0.0,
+            1.0
+          ]
+        },
+        {
+          "delay_ms": 16.73,
+          "gain": 0.3713,
+          "distance_m": 2.87,
+          "direction": [
+            -1.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "delay_ms": 19.84,
+          "gain": 0.3228,
+          "distance_m": 3.402,
+          "direction": [
+            -0.7071,
+            0.0,
+            -0.7071
+          ]
+        },
+        {
+          "delay_ms": 28.51,
+          "gain": 0.2363,
+          "distance_m": 4.889,
+          "direction": [
+            0.0,
+            1.0,
+            0.0
+          ]
+        }
+      ],
+      "wet_scale": 0.6226,
+      "level": "L2",
+      "description": "open, width unbounded in scan"
+    },
+    {
+      "id": "Z04",
+      "name": "Z04",
+      "arc": [
+        24.0,
+        32.0
+      ],
+      "bbox": {
+        "min": [
+          14.712,
+          -1.7307,
+          7.0167
+        ],
+        "max": [
+          29.4255,
+          -0.0068,
+          25.7134
+        ]
+      },
+      "probe_points": [
+        [
+          20.5789,
+          -0.0097,
+          15.0114
+        ],
+        [
+          22.0449,
+          -0.0141,
+          16.3699
+        ],
+        [
+          23.4049,
+          -0.0926,
+          17.8345
+        ]
+      ],
+      "material": "concrete",
+      "absorption": 0.6628,
+      "absorption_bands": {
+        "low": 0.6593,
+        "mid": 0.6628,
+        "high": 0.6698
+      },
+      "open_fraction": 0.6524,
+      "enclosed": false,
+      "volume_m3": 5826.29,
+      "surface_area_m2": 8310.066,
+      "mean_free_path_m": 2.804,
+      "rt60_sabine_s": 0.1704,
+      "rt60_eyring_s": 0.1039,
+      "rt60_s": 0.1039,
+      "rt60_bands_s": {
+        "low": 0.1049,
+        "mid": 0.1039,
+        "high": 0.102
+      },
+      "early_reflections": [
+        {
+          "delay_ms": 9.29,
+          "gain": 0.5812,
+          "distance_m": 1.593,
+          "direction": [
+            0.0,
+            -1.0,
+            0.0
+          ]
+        },
+        {
+          "delay_ms": 13.8,
+          "gain": 0.4329,
+          "distance_m": 2.367,
+          "direction": [
+            -0.7071,
+            0.0,
+            0.7071
+          ]
+        },
+        {
+          "delay_ms": 14.64,
+          "gain": 0.4132,
+          "distance_m": 2.512,
+          "direction": [
+            0.0,
+            0.0,
+            -1.0
+          ]
+        },
+        {
+          "delay_ms": 15.42,
+          "gain": 0.3967,
+          "distance_m": 2.644,
+          "direction": [
+            0.7071,
+            0.0,
+            -0.7071
+          ]
+        },
+        {
+          "delay_ms": 15.74,
+          "gain": 0.3901,
+          "distance_m": 2.7,
+          "direction": [
+            0.0,
+            0.0,
+            1.0
+          ]
+        },
+        {
+          "delay_ms": 16.25,
+          "gain": 0.3803,
+          "distance_m": 2.786,
+          "direction": [
+            1.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "delay_ms": 16.56,
+          "gain": 0.3745,
+          "distance_m": 2.84,
+          "direction": [
+            -1.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "delay_ms": 16.93,
+          "gain": 0.3679,
+          "distance_m": 2.903,
+          "direction": [
+            0.7071,
+            0.0,
+            0.7071
+          ]
+        },
+        {
+          "delay_ms": 16.97,
+          "gain": 0.3671,
+          "distance_m": 2.91,
+          "direction": [
+            -0.7071,
+            0.0,
+            -0.7071
+          ]
+        },
+        {
+          "delay_ms": 23.94,
+          "gain": 0.2752,
+          "distance_m": 4.106,
+          "direction": [
+            0.0,
+            1.0,
+            0.0
+          ]
+        }
+      ],
+      "wet_scale": 0.5107,
+      "level": "L2",
+      "description": "open, width unbounded in scan"
+    },
+    {
+      "id": "Z05",
+      "name": "Z05",
+      "arc": [
+        32.0,
+        40.0
+      ],
+      "bbox": {
+        "min": [
+          20.5201,
+          -2.5304,
+          12.4207
+        ],
+        "max": [
+          38.8486,
+          -0.2807,
+          27.5859
+        ]
+      },
+      "probe_points": [
+        [
+          26.4224,
+          -0.4834,
+          20.4331
+        ],
+        [
+          27.8964,
+          -0.677,
+          21.7666
+        ],
+        [
+          29.4318,
+          -0.8795,
+          23.0296
+        ]
+      ],
+      "material": "concrete",
+      "absorption": 0.6205,
+      "absorption_bands": {
+        "low": 0.6166,
+        "mid": 0.6205,
+        "high": 0.6283
+      },
+      "open_fraction": 0.6087,
+      "enclosed": false,
+      "volume_m3": 7107.816,
+      "surface_area_m2": 8668.439,
+      "mean_free_path_m": 3.28,
+      "rt60_sabine_s": 0.2129,
+      "rt60_eyring_s": 0.1364,
+      "rt60_s": 0.1364,
+      "rt60_bands_s": {
+        "low": 0.1378,
+        "mid": 0.1364,
+        "high": 0.1335
+      },
+      "early_reflections": [
+        {
+          "delay_ms": 8.94,
+          "gain": 0.5967,
+          "distance_m": 1.534,
+          "direction": [
+            0.0,
+            -1.0,
+            0.0
+          ]
+        },
+        {
+          "delay_ms": 13.41,
+          "gain": 0.4427,
+          "distance_m": 2.3,
+          "direction": [
+            -0.7071,
+            0.0,
+            0.7071
+          ]
+        },
+        {
+          "delay_ms": 13.86,
+          "gain": 0.4315,
+          "distance_m": 2.377,
+          "direction": [
+            -1.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "delay_ms": 13.95,
+          "gain": 0.4293,
+          "distance_m": 2.392,
+          "direction": [
+            -0.7071,
+            0.0,
+            -0.7071
+          ]
+        },
+        {
+          "delay_ms": 14.87,
+          "gain": 0.4082,
+          "distance_m": 2.55,
+          "direction": [
+            0.0,
+            0.0,
+            -1.0
+          ]
+        },
+        {
+          "delay_ms": 15.21,
+          "gain": 0.401,
+          "distance_m": 2.608,
+          "direction": [
+            0.7071,
+            0.0,
+            -0.7071
+          ]
+        },
+        {
+          "delay_ms": 15.59,
+          "gain": 0.3931,
+          "distance_m": 2.674,
+          "direction": [
+            0.0,
+            0.0,
+            1.0
+          ]
+        },
+        {
+          "delay_ms": 17.28,
+          "gain": 0.3617,
+          "distance_m": 2.964,
+          "direction": [
+            1.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "delay_ms": 17.78,
+          "gain": 0.3535,
+          "distance_m": 3.049,
+          "direction": [
+            0.0,
+            1.0,
+            0.0
+          ]
+        },
+        {
+          "delay_ms": 19.0,
+          "gain": 0.3346,
+          "distance_m": 3.258,
+          "direction": [
+            0.7071,
+            0.0,
+            0.7071
+          ]
+        }
+      ],
+      "wet_scale": 0.5434,
+      "level": "L2",
+      "description": "open, width 9.88 m"
+    },
+    {
+      "id": "Z06",
+      "name": "Z06",
+      "arc": [
+        40.0,
+        48.0
+      ],
+      "bbox": {
+        "min": [
+          23.6502,
+          -3.3101,
+          21.34
+        ],
+        "max": [
+          41.1561,
+          -1.0804,
+          34.3692
+        ]
+      },
+      "probe_points": [
+        [
+          32.4234,
+          -1.2765,
+          25.6518
+        ],
+        [
+          33.8647,
+          -1.4729,
+          27.0163
+        ],
+        [
+          35.4015,
+          -1.6565,
+          28.2761
+        ]
+      ],
+      "material": "concrete",
+      "absorption": 0.6195,
+      "absorption_bands": {
+        "low": 0.6156,
+        "mid": 0.6195,
+        "high": 0.6273
+      },
+      "open_fraction": 0.6077,
+      "enclosed": false,
+      "volume_m3": 7164.166,
+      "surface_area_m2": 6687.78,
+      "mean_free_path_m": 4.285,
+      "rt60_sabine_s": 0.2786,
+      "rt60_eyring_s": 0.1786,
+      "rt60_s": 0.1786,
+      "rt60_bands_s": {
+        "low": 0.1805,
+        "mid": 0.1786,
+        "high": 0.1749
+      },
+      "early_reflections": [
+        {
+          "delay_ms": 9.04,
+          "gain": 0.5924,
+          "distance_m": 1.55,
+          "direction": [
+            0.0,
+            -1.0,
+            0.0
+          ]
+        },
+        {
+          "delay_ms": 14.23,
+          "gain": 0.4226,
+          "distance_m": 2.441,
+          "direction": [
+            -0.7071,
+            0.0,
+            -0.7071
+          ]
+        },
+        {
+          "delay_ms": 14.28,
+          "gain": 0.4214,
+          "distance_m": 2.449,
+          "direction": [
+            0.0,
+            0.0,
+            -1.0
+          ]
+        },
+        {
+          "delay_ms": 14.61,
+          "gain": 0.414,
+          "distance_m": 2.505,
+          "direction": [
+            -1.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "delay_ms": 15.17,
+          "gain": 0.4018,
+          "distance_m": 2.601,
+          "direction": [
+            0.7071,
+            0.0,
+            -0.7071
+          ]
+        },
+        {
+          "delay_ms": 15.35,
+          "gain": 0.398,
+          "distance_m": 2.632,
+          "direction": [
+            -0.7071,
+            0.0,
+            0.7071
+          ]
+        },
+        {
+          "delay_ms": 17.93,
+          "gain": 0.351,
+          "distance_m": 3.075,
+          "direction": [
+            0.0,
+            0.0,
+            1.0
+          ]
+        },
+        {
+          "delay_ms": 18.22,
+          "gain": 0.3464,
+          "distance_m": 3.125,
+          "direction": [
+            1.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "delay_ms": 19.74,
+          "gain": 0.3241,
+          "distance_m": 3.385,
+          "direction": [
+            0.7071,
+            0.0,
+            0.7071
+          ]
+        },
+        {
+          "delay_ms": 29.47,
+          "gain": 0.2295,
+          "distance_m": 5.055,
+          "direction": [
+            0.0,
+            1.0,
+            0.0
+          ]
+        }
+      ],
+      "wet_scale": 0.5442,
+      "level": "L2",
+      "description": "open, width 18.04 m"
+    },
+    {
+      "id": "Z07",
+      "name": "Z07",
+      "arc": [
+        48.0,
+        53.0
+      ],
+      "bbox": {
+        "min": [
+          36.2251,
+          -3.8064,
+          21.34
+        ],
+        "max": [
+          44.5581,
+          -1.8601,
+          39.7064
+        ]
+      },
+      "probe_points": [
+        [
+          38.1224,
+          -1.9913,
+          30.0167
+        ],
+        [
+          39.1977,
+          -2.139,
+          30.6447
+        ],
+        [
+          40.2079,
+          -2.2497,
+          31.364
+        ]
+      ],
+      "material": "concrete",
+      "absorption": 0.6252,
+      "absorption_bands": {
+        "low": 0.6213,
+        "mid": 0.6252,
+        "high": 0.6329
+      },
+      "open_fraction": 0.6136,
+      "enclosed": false,
+      "volume_m3": 8674.291,
+      "surface_area_m2": 8587.819,
+      "mean_free_path_m": 4.04,
+      "rt60_sabine_s": 0.2603,
+      "rt60_eyring_s": 0.1658,
+      "rt60_s": 0.1658,
+      "rt60_bands_s": {
+        "low": 0.1676,
+        "mid": 0.1658,
+        "high": 0.1624
+      },
+      "early_reflections": [
+        {
+          "delay_ms": 9.03,
+          "gain": 0.5927,
+          "distance_m": 1.549,
+          "direction": [
+            0.0,
+            -1.0,
+            0.0
+          ]
+        },
+        {
+          "delay_ms": 13.76,
+          "gain": 0.4339,
+          "distance_m": 2.36,
+          "direction": [
+            -0.7071,
+            0.0,
+            -0.7071
+          ]
+        },
+        {
+          "delay_ms": 14.06,
+          "gain": 0.4267,
+          "distance_m": 2.411,
+          "direction": [
+            0.0,
+            0.0,
+            -1.0
+          ]
+        },
+        {
+          "delay_ms": 14.83,
+          "gain": 0.409,
+          "distance_m": 2.544,
+          "direction": [
+            -1.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "delay_ms": 15.3,
+          "gain": 0.3991,
+          "distance_m": 2.624,
+          "direction": [
+            -0.7071,
+            0.0,
+            0.7071
+          ]
+        },
+        {
+          "delay_ms": 16.22,
+          "gain": 0.3809,
+          "distance_m": 2.781,
+          "direction": [
+            0.7071,
+            0.0,
+            -0.7071
+          ]
+        },
+        {
+          "delay_ms": 16.42,
+          "gain": 0.3771,
+          "distance_m": 2.815,
+          "direction": [
+            0.0,
+            0.0,
+            1.0
+          ]
+        },
+        {
+          "delay_ms": 17.71,
+          "gain": 0.3546,
+          "distance_m": 3.037,
+          "direction": [
+            1.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "delay_ms": 20.11,
+          "gain": 0.3191,
+          "distance_m": 3.448,
+          "direction": [
+            0.7071,
+            0.0,
+            0.7071
+          ]
+        },
+        {
+          "delay_ms": 32.6,
+          "gain": 0.2099,
+          "distance_m": 5.591,
+          "direction": [
+            0.0,
+            1.0,
+            0.0
+          ]
+        }
+      ],
+      "wet_scale": 0.5398,
+      "level": "L1",
+      "description": "open, width 23.16 m"
+    },
+    {
+      "id": "Z08",
+      "name": "Z08",
+      "arc": [
+        53.0,
+        54.0
+      ],
+      "bbox": {
+        "min": [
+          38.2989,
+          -3.8811,
+          24.7242
+        ],
+        "max": [
+          43.9143,
+          1.7136,
+          39.7064
+        ]
+      },
+      "probe_points": [
+        [
+          41.2676,
+          -2.3775,
+          32.4051
+        ],
+        [
+          41.4204,
+          -2.3959,
+          32.6017
+        ],
+        [
+          41.5723,
+          -2.414,
+          32.7988
+        ]
+      ],
+      "material": "concrete",
+      "absorption": 0.6128,
+      "absorption_bands": {
+        "low": 0.6088,
+        "mid": 0.6128,
+        "high": 0.6208
+      },
+      "open_fraction": 0.6008,
+      "enclosed": false,
+      "volume_m3": 9647.415,
+      "surface_area_m2": 10712.088,
+      "mean_free_path_m": 3.602,
+      "rt60_sabine_s": 0.2368,
+      "rt60_eyring_s": 0.1529,
+      "rt60_s": 0.1529,
+      "rt60_bands_s": {
+        "low": 0.1546,
+        "mid": 0.1529,
+        "high": 0.1496
+      },
+      "early_reflections": [
+        {
+          "delay_ms": 7.49,
+          "gain": 0.6732,
+          "distance_m": 1.284,
+          "direction": [
+            0.0,
+            1.0,
+            0.0
+          ]
+        },
+        {
+          "delay_ms": 9.03,
+          "gain": 0.5926,
+          "distance_m": 1.549,
+          "direction": [
+            0.0,
+            -1.0,
+            0.0
+          ]
+        },
+        {
+          "delay_ms": 13.19,
+          "gain": 0.4485,
+          "distance_m": 2.261,
+          "direction": [
+            -0.7071,
+            0.0,
+            0.7071
+          ]
+        },
+        {
+          "delay_ms": 14.38,
+          "gain": 0.4191,
+          "distance_m": 2.467,
+          "direction": [
+            0.0,
+            0.0,
+            -1.0
+          ]
+        },
+        {
+          "delay_ms": 14.66,
+          "gain": 0.4129,
+          "distance_m": 2.514,
+          "direction": [
+            0.0,
+            0.0,
+            1.0
+          ]
+        },
+        {
+          "delay_ms": 15.04,
+          "gain": 0.4045,
+          "distance_m": 2.58,
+          "direction": [
+            -0.7071,
+            0.0,
+            -0.7071
+          ]
+        },
+        {
+          "delay_ms": 16.26,
+          "gain": 0.38,
+          "distance_m": 2.789,
+          "direction": [
+            0.7071,
+            0.0,
+            -0.7071
+          ]
+        },
+        {
+          "delay_ms": 16.53,
+          "gain": 0.3751,
+          "distance_m": 2.835,
+          "direction": [
+            -1.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "delay_ms": 17.94,
+          "gain": 0.3508,
+          "distance_m": 3.077,
+          "direction": [
+            0.7071,
+            0.0,
+            0.7071
+          ]
+        },
+        {
+          "delay_ms": 18.7,
+          "gain": 0.3389,
+          "distance_m": 3.208,
+          "direction": [
+            1.0,
+            0.0,
+            0.0
+          ]
+        }
+      ],
+      "wet_scale": 0.5494,
+      "level": "L1",
+      "description": "enclosed, width unbounded in scan, ceiling 5.52 m"
+    },
+    {
+      "id": "Z09",
+      "name": "Z09",
+      "arc": [
+        54.0,
+        60.0
+      ],
+      "bbox": {
+        "min": [
+          39.1372,
+          -4.5395,
+          24.9911
+        ],
+        "max": [
+          50.7499,
+          -2.4311,
+          43.6266
+        ]
+      },
+      "probe_points": [
+        [
+          42.7367,
+          -2.5911,
+          34.0881
+        ],
+        [
+          43.8164,
+          -2.7629,
+          35.1168
+        ],
+        [
+          44.7545,
+          -2.8884,
+          36.274
+        ]
+      ],
+      "material": "concrete",
+      "absorption": 0.6414,
+      "absorption_bands": {
+        "low": 0.6377,
+        "mid": 0.6414,
+        "high": 0.6488
+      },
+      "open_fraction": 0.6303,
+      "enclosed": false,
+      "volume_m3": 12838.48,
+      "surface_area_m2": 14954.945,
+      "mean_free_path_m": 3.434,
+      "rt60_sabine_s": 0.2156,
+      "rt60_eyring_s": 0.1349,
+      "rt60_s": 0.1349,
+      "rt60_bands_s": {
+        "low": 0.1362,
+        "mid": 0.1349,
+        "high": 0.1322
+      },
+      "early_reflections": [
+        {
+          "delay_ms": 9.07,
+          "gain": 0.5909,
+          "distance_m": 1.556,
+          "direction": [
+            0.0,
+            -1.0,
+            0.0
+          ]
+        },
+        {
+          "delay_ms": 9.82,
+          "gain": 0.5588,
+          "distance_m": 1.683,
+          "direction": [
+            -0.7071,
+            0.0,
+            0.7071
+          ]
+        },
+        {
+          "delay_ms": 12.79,
+          "gain": 0.4591,
+          "distance_m": 2.193,
+          "direction": [
+            -1.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "delay_ms": 14.25,
+          "gain": 0.4222,
+          "distance_m": 2.443,
+          "direction": [
+            -0.7071,
+            0.0,
+            -0.7071
+          ]
+        },
+        {
+          "delay_ms": 16.18,
+          "gain": 0.3816,
+          "distance_m": 2.775,
+          "direction": [
+            0.0,
+            0.0,
+            -1.0
+          ]
+        },
+        {
+          "delay_ms": 16.29,
+          "gain": 0.3794,
+          "distance_m": 2.794,
+          "direction": [
+            0.0,
+            0.0,
+            1.0
+          ]
+        },
+        {
+          "delay_ms": 16.91,
+          "gain": 0.3682,
+          "distance_m": 2.9,
+          "direction": [
+            0.7071,
+            0.0,
+            -0.7071
+          ]
+        },
+        {
+          "delay_ms": 19.12,
+          "gain": 0.3328,
+          "distance_m": 3.279,
+          "direction": [
+            1.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "delay_ms": 19.46,
+          "gain": 0.328,
+          "distance_m": 3.337,
+          "direction": [
+            0.7071,
+            0.0,
+            0.7071
+          ]
+        },
+        {
+          "delay_ms": 24.33,
+          "gain": 0.2714,
+          "distance_m": 4.173,
+          "direction": [
+            0.0,
+            1.0,
+            0.0
+          ]
+        }
+      ],
+      "wet_scale": 0.5273,
+      "level": "L1",
+      "description": "open, width 7.18 m"
+    },
+    {
+      "id": "Z10",
+      "name": "Z10",
+      "arc": [
+        60.0,
+        68.0
+      ],
+      "bbox": {
+        "min": [
+          38.9414,
+          -5.2476,
+          31.2483
+        ],
+        "max": [
+          55.0259,
+          -3.0895,
+          47.5633
+        ]
+      },
+      "probe_points": [
+        [
+          46.5664,
+          -3.3589,
+          39.2085
+        ],
+        [
+          47.0413,
+          -3.5283,
+          41.1377
+        ],
+        [
+          47.0345,
+          -3.6896,
+          43.1255
+        ]
+      ],
+      "material": "concrete",
+      "absorption": 0.6364,
+      "absorption_bands": {
+        "low": 0.6326,
+        "mid": 0.6364,
+        "high": 0.6439
+      },
+      "open_fraction": 0.6251,
+      "enclosed": false,
+      "volume_m3": 9362.311,
+      "surface_area_m2": 10189.316,
+      "mean_free_path_m": 3.675,
+      "rt60_sabine_s": 0.2326,
+      "rt60_eyring_s": 0.1463,
+      "rt60_s": 0.1463,
+      "rt60_bands_s": {
+        "low": 0.1478,
+        "mid": 0.1463,
+        "high": 0.1434
+      },
+      "early_reflections": [
+        {
+          "delay_ms": 8.71,
+          "gain": 0.608,
+          "distance_m": 1.493,
+          "direction": [
+            0.0,
+            -1.0,
+            0.0
+          ]
+        },
+        {
+          "delay_ms": 11.25,
+          "gain": 0.5059,
+          "distance_m": 1.929,
+          "direction": [
+            -0.7071,
+            0.0,
+            0.7071
+          ]
+        },
+        {
+          "delay_ms": 12.16,
+          "gain": 0.4773,
+          "distance_m": 2.085,
+          "direction": [
+            -1.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "delay_ms": 13.45,
+          "gain": 0.4416,
+          "distance_m": 2.307,
+          "direction": [
+            -0.7071,
+            0.0,
+            -0.7071
+          ]
+        },
+        {
+          "delay_ms": 14.96,
+          "gain": 0.4062,
+          "distance_m": 2.566,
+          "direction": [
+            0.0,
+            0.0,
+            -1.0
+          ]
+        },
+        {
+          "delay_ms": 15.68,
+          "gain": 0.3913,
+          "distance_m": 2.689,
+          "direction": [
+            0.7071,
+            0.0,
+            -0.7071
+          ]
+        },
+        {
+          "delay_ms": 17.11,
+          "gain": 0.3647,
+          "distance_m": 2.934,
+          "direction": [
+            0.0,
+            0.0,
+            1.0
+          ]
+        },
+        {
+          "delay_ms": 18.31,
+          "gain": 0.345,
+          "distance_m": 3.14,
+          "direction": [
+            1.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "delay_ms": 18.85,
+          "gain": 0.3368,
+          "distance_m": 3.232,
+          "direction": [
+            0.7071,
+            0.0,
+            0.7071
+          ]
+        }
+      ],
+      "wet_scale": 0.5312,
+      "level": "L0",
+      "description": "open, width unbounded in scan"
+    },
+    {
+      "id": "Z11",
+      "name": "Z11",
+      "arc": [
+        68.0,
+        69.3729
+      ],
+      "bbox": {
+        "min": [
+          38.5586,
+          -5.3145,
+          42.553
+        ],
+        "max": [
+          54.1367,
+          -3.7976,
+          48.9419
+        ]
+      },
+      "probe_points": [
+        [
+          46.4394,
+          -3.8148,
+          45.386
+        ],
+        [
+          46.3378,
+          -3.8325,
+          45.7129
+        ],
+        [
+          46.2359,
+          -3.8494,
+          46.0399
+        ]
+      ],
+      "material": "concrete",
+      "absorption": 0.6572,
+      "absorption_bands": {
+        "low": 0.6537,
+        "mid": 0.6572,
+        "high": 0.6643
+      },
+      "open_fraction": 0.6466,
+      "enclosed": false,
+      "volume_m3": 12583.228,
+      "surface_area_m2": 18804.867,
+      "mean_free_path_m": 2.677,
+      "rt60_sabine_s": 0.164,
+      "rt60_eyring_s": 0.1007,
+      "rt60_s": 0.1007,
+      "rt60_bands_s": {
+        "low": 0.1017,
+        "mid": 0.1007,
+        "high": 0.0988
+      },
+      "early_reflections": [
+        {
+          "delay_ms": 8.96,
+          "gain": 0.5962,
+          "distance_m": 1.536,
+          "direction": [
+            0.0,
+            -1.0,
+            0.0
+          ]
+        },
+        {
+          "delay_ms": 15.21,
+          "gain": 0.4009,
+          "distance_m": 2.609,
+          "direction": [
+            0.7071,
+            0.0,
+            -0.7071
+          ]
+        },
+        {
+          "delay_ms": 15.73,
+          "gain": 0.3903,
+          "distance_m": 2.698,
+          "direction": [
+            0.0,
+            0.0,
+            -1.0
+          ]
+        },
+        {
+          "delay_ms": 17.19,
+          "gain": 0.3633,
+          "distance_m": 2.948,
+          "direction": [
+            1.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "delay_ms": 17.33,
+          "gain": 0.3608,
+          "distance_m": 2.973,
+          "direction": [
+            0.0,
+            0.0,
+            1.0
+          ]
+        },
+        {
+          "delay_ms": 19.54,
+          "gain": 0.3268,
+          "distance_m": 3.351,
+          "direction": [
+            0.7071,
+            0.0,
+            0.7071
+          ]
+        },
+        {
+          "delay_ms": 22.33,
+          "gain": 0.2921,
+          "distance_m": 3.83,
+          "direction": [
+            -0.7071,
+            0.0,
+            0.7071
+          ]
+        },
+        {
+          "delay_ms": 70.97,
+          "gain": 0.1023,
+          "distance_m": 12.171,
+          "direction": [
+            -0.7071,
+            0.0,
+            -0.7071
+          ]
+        },
+        {
+          "delay_ms": 101.34,
+          "gain": 0.0728,
+          "distance_m": 17.38,
+          "direction": [
+            -1.0,
+            0.0,
+            0.0
+          ]
+        }
+      ],
+      "wet_scale": 0.5151,
+      "level": "L0",
+      "description": "open, width unbounded in scan"
+    }
+  ]
+}

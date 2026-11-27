@@ -1,18 +1,18 @@
 {
   "game": "demo_darmstadt",
-  "builtAt": "2026-11-27T19:34:37.882Z",
+  "builtAt": "2026-11-27T22:35:47.640Z",
   "hasLowPlaceProfile": true,
   "budgets": {
     "firstLoadMb": 15,
     "totalMb": 150
   },
   "firstLoad": {
-    "bytes": 11663192,
-    "mb": 11.123,
+    "bytes": 11805425,
+    "mb": 11.259,
     "fileCount": 17,
     "files": [
-      "assets/index-BMy2KfiD.css",
-      "assets/index-C96bUx9a.js",
+      "assets/index-Cxztqutk.js",
+      "assets/index-DohMv105.css",
       "assets/places/darmstadt_a/ambience.ogg",
       "assets/places/darmstadt_a/props.json",
       "assets/places/darmstadt_a/scene_low.spz",
@@ -31,24 +31,30 @@
     ]
   },
   "total": {
-    "bytes": 46859613,
-    "mb": 44.689,
-    "fileCount": 25
+    "bytes": 51273220,
+    "mb": 48.898,
+    "fileCount": 30
   },
   "budgetOk": true,
   "violations": [],
   "files": [
     {
-      "path": "assets/index-BMy2KfiD.css",
-      "bytes": 10349,
+      "path": "assets/index-Cxztqutk.js",
+      "bytes": 6108995,
       "category": "app",
       "firstLoad": true
     },
     {
-      "path": "assets/index-C96bUx9a.js",
-      "bytes": 5967193,
+      "path": "assets/index-DohMv105.css",
+      "bytes": 10780,
       "category": "app",
       "firstLoad": true
+    },
+    {
+      "path": "assets/places/darmstadt_a/acoustics.json",
+      "bytes": 37007,
+      "category": "place_other",
+      "firstLoad": false
     },
     {
       "path": "assets/places/darmstadt_a/ambience.ogg",
@@ -78,6 +84,12 @@
       "path": "assets/places/darmstadt_a/geometry/walkable.json",
       "bytes": 222180,
       "category": "place_geometry",
+      "firstLoad": false
+    },
+    {
+      "path": "assets/places/darmstadt_a/normals.bin",
+      "bytes": 3493348,
+      "category": "place_other",
       "firstLoad": false
     },
     {
@@ -138,6 +150,24 @@
       "path": "games/demo_darmstadt/audio/README.md",
       "bytes": 107,
       "category": "game_audio",
+      "firstLoad": false
+    },
+    {
+      "path": "games/demo_darmstadt/direction/echoes.analysis.json",
+      "bytes": 49711,
+      "category": "game_direction",
+      "firstLoad": false
+    },
+    {
+      "path": "games/demo_darmstadt/direction/echoes.json",
+      "bytes": 16733,
+      "category": "game_direction",
+      "firstLoad": false
+    },
+    {
+      "path": "games/demo_darmstadt/direction/echoes.ogg",
+      "bytes": 674575,
+      "category": "game_direction_audio",
       "firstLoad": false
     },
     {
