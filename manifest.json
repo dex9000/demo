@@ -1,17 +1,17 @@
 {
   "game": "demo_darmstadt",
-  "builtAt": "2026-11-28T09:14:01.993Z",
+  "builtAt": "2026-11-28T10:16:42.326Z",
   "hasLowPlaceProfile": true,
   "budgets": {
     "firstLoadMb": 15,
     "totalMb": 150
   },
   "firstLoad": {
-    "bytes": 11934084,
-    "mb": 11.381,
+    "bytes": 11943975,
+    "mb": 11.391,
     "fileCount": 17,
     "files": [
-      "assets/index-DWvPZ4wR.js",
+      "assets/index-BiCZP2t5.js",
       "assets/index-pB6eReFj.css",
       "assets/places/darmstadt_a/ambience.ogg",
       "assets/places/darmstadt_a/props.json",
@@ -31,16 +31,16 @@
     ]
   },
   "total": {
-    "bytes": 51401878,
-    "mb": 49.021,
+    "bytes": 51411769,
+    "mb": 49.03,
     "fileCount": 30
   },
   "budgetOk": true,
   "violations": [],
   "files": [
     {
-      "path": "assets/index-DWvPZ4wR.js",
-      "bytes": 6236081,
+      "path": "assets/index-BiCZP2t5.js",
+      "bytes": 6245972,
       "category": "app",
       "firstLoad": true
     },
