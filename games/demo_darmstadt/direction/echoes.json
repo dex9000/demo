@@ -1,7 +1,7 @@
 {
   "version": 1,
   "id": "echoes",
-  "title": "Echoes of Light — Darmstadt Moat (Claude cut 2)",
+  "title": "Echoes of Light — Darmstadt Moat (Claude cut 3)",
   "duration": 45,
   "fps": 30,
   "loop": true,
@@ -578,7 +578,7 @@
           ]
         ],
         "dissolve.lift": 1.15,
-        "dissolve.glow": 0.85,
+        "dissolve.glow": 0.6,
         "depth.split": 0.75,
         "depth.near": 3.0,
         "depth.far": 12.5,
@@ -744,7 +744,7 @@
         "music.bass→breathing.amp": 0.44,
         "music.bass→flow.amount": 0.42,
         "music.mid→neon.amount": 0.25,
-        "music.high→dissolve.glow": 0.38,
+        "music.high→dissolve.glow": 0.0,
         "music.onset→flow.speed": 0.35
       },
       "keys": [

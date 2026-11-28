@@ -21,9 +21,21 @@
       "interact": {
         "push": true,
         "pickup": true,
-        "inspect": false
+        "inspect": true
+      },
+      "inspect": {
+        "details": [
+          {
+            "id": "seat_date",
+            "at": [0.02, 0.44, -0.02],
+            "normal": [0, -1, 0],
+            "text": "Scratched under the seat: 1974",
+            "event": "chair_seat_date_found"
+          }
+        ]
       },
       "tags": ["furniture", "chair"],
+      "highlight": "interact",
       "render": {
         "color_match": true,
         "light_match": {"gain": 0.92, "kelvin": 5400, "saturation": 0.84, "ao": 0.22},

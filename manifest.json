@@ -1,18 +1,18 @@
 {
   "game": "demo_darmstadt",
-  "builtAt": "2026-11-27T22:35:47.640Z",
+  "builtAt": "2026-11-28T09:14:01.993Z",
   "hasLowPlaceProfile": true,
   "budgets": {
     "firstLoadMb": 15,
     "totalMb": 150
   },
   "firstLoad": {
-    "bytes": 11805425,
-    "mb": 11.259,
+    "bytes": 11934084,
+    "mb": 11.381,
     "fileCount": 17,
     "files": [
-      "assets/index-Cxztqutk.js",
-      "assets/index-DohMv105.css",
+      "assets/index-DWvPZ4wR.js",
+      "assets/index-pB6eReFj.css",
       "assets/places/darmstadt_a/ambience.ogg",
       "assets/places/darmstadt_a/props.json",
       "assets/places/darmstadt_a/scene_low.spz",
@@ -31,22 +31,22 @@
     ]
   },
   "total": {
-    "bytes": 51273220,
-    "mb": 48.898,
+    "bytes": 51401878,
+    "mb": 49.021,
     "fileCount": 30
   },
   "budgetOk": true,
   "violations": [],
   "files": [
     {
-      "path": "assets/index-Cxztqutk.js",
-      "bytes": 6108995,
+      "path": "assets/index-DWvPZ4wR.js",
+      "bytes": 6236081,
       "category": "app",
       "firstLoad": true
     },
     {
-      "path": "assets/index-DohMv105.css",
-      "bytes": 10780,
+      "path": "assets/index-pB6eReFj.css",
+      "bytes": 11811,
       "category": "app",
       "firstLoad": true
     },
@@ -160,7 +160,7 @@
     },
     {
       "path": "games/demo_darmstadt/direction/echoes.json",
-      "bytes": 16733,
+      "bytes": 16732,
       "category": "game_direction",
       "firstLoad": false
     },
@@ -172,7 +172,7 @@
     },
     {
       "path": "games/demo_darmstadt/entities.json",
-      "bytes": 1288,
+      "bytes": 1604,
       "category": "game_config",
       "firstLoad": true
     },
@@ -214,7 +214,7 @@
     },
     {
       "path": "index.html",
-      "bytes": 14880,
+      "bytes": 15106,
       "category": "app",
       "firstLoad": true
     }
